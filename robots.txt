@@ -1,0 +1,3 @@
+# Automated crawlers, AI bots and scrapers are not permitted on this site.
+User-agent: *
+Disallow: /
